@@ -1,5 +1,4 @@
-Welcome to the hello-world wiki by Martin Stufi!
-#Header 1
+#Welcome to the hello-world wiki by Martin Stufi!
 
 ##Header 2
 
